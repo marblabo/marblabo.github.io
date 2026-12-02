@@ -2,16 +2,19 @@
 @font-face{font-family:"Barlow";font-weight:700;font-display:swap;src:url(fonts/Barlow-Bold.woff2) format("woff2")}
 @font-face{font-family:"Noto Sans JP";font-weight:400;font-display:swap;src:url(fonts/NotoSansJP-Regular.woff2) format("woff2")}
 @font-face{font-family:"Noto Sans JP";font-weight:700;font-display:swap;src:url(fonts/NotoSansJP-Bold.woff2) format("woff2")}
-:root{--bg:#f6f4fb;--card:#fff;--ink:#1d1b2e;--muted:#6a6490;--line:#e3dff0;--accent:#5a46b8;--gold:#c8963a}
-@media (prefers-color-scheme:dark){:root{--bg:#0f0c24;--card:#1a1636;--ink:#ece9f7;--muted:#a9a3c8;--line:#322c58;--accent:#9a86f0;--gold:#e8c57a}}
+:root{--bg:#f4f2ee;--card:#fff;--ink:#1c1b1f;--muted:#6b6760;--line:#e4e0d8;--accent:#8f6310;--gold:#c8963a;--heroline:#e8c57a;--ontone:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#111013;--card:#1a191d;--ink:#efece6;--muted:#aaa59b;--line:#2f2d33;--accent:#e8c57a;--gold:#e8c57a;--ontone:#151417}}
+/* Marbsynth pages: the violet of the app icon */
+body.ms{--accent:#9a2fb3;--heroline:#b146c6}
+@media (prefers-color-scheme:dark){body.ms{--accent:#d27be3}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow","Noto Sans JP","Hiragino Sans",sans-serif;line-height:1.95;letter-spacing:.02em;font-size:16px;-webkit-text-size-adjust:100%}
-.hero{background:radial-gradient(60% 120% at 12% 0%,#35d6ee55 0%,transparent 60%),radial-gradient(60% 120% at 92% 10%,#d94fe055 0%,transparent 60%),linear-gradient(135deg,#1a1240,#2c1a6b 55%,#131033);color:#fff;padding:36px 20px 44px;text-align:center}
+.hero{background:#151417;border-top:4px solid var(--heroline);color:#fff;padding:36px 20px 44px;text-align:center}
 .hero img.wordmark{width:210px;max-width:60%;height:auto;display:block;margin:0 auto 10px}
-.hero p{margin:6px 0 0;color:#e7e2ff;font-size:.98rem}
+.hero p{margin:6px 0 0;color:#e9e6df;font-size:.98rem}
 .hero .icon{width:104px;height:104px;border-radius:23%;box-shadow:0 8px 28px #0008,0 0 0 1px #ffffff22;margin-bottom:18px}
 .wrap{max-width:720px;margin:-22px auto 40px;padding:0 16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;margin:0 0 16px;box-shadow:0 6px 20px #1d1b2e12}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;margin:0 0 16px;}
 h1{font-size:1.55rem;margin:.1em 0 .4em;line-height:1.35}
 h2{font-size:1.08rem;margin:1.6em 0 .5em;padding-left:.7em;border-left:4px solid var(--accent)}
 .card h2:first-of-type{margin-top:.6em}
@@ -23,7 +26,7 @@ a{color:var(--accent)}
 .lang a:hover{border-color:var(--accent)}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
 .btn{flex:1 1 200px;text-align:center;padding:13px 16px;border-radius:14px;text-decoration:none;font-weight:600;border:1px solid var(--line);color:var(--ink);background:var(--card)}
-.btn.primary{background:linear-gradient(180deg,#9a86f0,#5a46b8);color:#fff;border-color:transparent;box-shadow:0 4px 0 #2c2268,0 8px 16px #5a46b855}
+.btn.primary{background:var(--accent);color:var(--ontone);border-color:transparent}
 .faq{border-top:1px solid var(--line);padding:10px 0}
 .faq:first-of-type{border-top:0}
 .faq b{display:block}
@@ -56,7 +59,7 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 .steps{list-style:none;counter-reset:s;padding:0;margin:.6em 0}
 .steps li{counter-increment:s;position:relative;padding:12px 0 12px 46px;border-top:1px solid var(--line);margin:0}
 .steps li:first-child{border-top:0}
-.steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;text-align:center;line-height:32px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--ontone);font-weight:700;text-align:center;line-height:32px}
 .steps b{display:block}
 .shots{display:flex;gap:10px;overflow-x:auto;padding:4px 0 10px;scroll-snap-type:x mandatory}
 .shots img{flex:0 0 auto;width:150px;height:auto;border-radius:14px;border:1px solid var(--line);scroll-snap-align:start}
@@ -84,7 +87,7 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 .hero h1.brand{line-height:0}
 .hero h1.brand img{width:300px;max-width:72%;height:auto;display:inline-block}
 footer .flogo{text-align:center;margin:0 0 10px}
-footer .flogo img{width:170px;height:auto;display:inline-block;background:#1a1240;padding:12px 20px;border-radius:12px}
+footer .flogo img{width:170px;height:auto;display:inline-block;background:#151417;padding:12px 20px;border-radius:12px}
 .nw{white-space:nowrap}
 .hero a.store{display:block;width:max-content;margin:24px auto 0}
 .hero a.store img{display:block;width:auto;height:48px}
